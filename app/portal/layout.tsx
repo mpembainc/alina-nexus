@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { LayoutDashboard, Image as ImageIcon, Settings, LogOut, Menu, Users } from 'lucide-react';
 import ConfirmDialog from '@/components/ui/ConfirmDialog';
@@ -12,6 +12,22 @@ export default function PortalLayout({
 }) {
   const [showLogoutConfirm, setShowLogoutConfirm] = useState(false);
   const [isLoggingOut, setIsLoggingOut] = useState(false);
+  const [user, setUser] = useState<{ fullName: string, isAdmin: boolean } | null>(null);
+
+  useEffect(() => {
+    const fetchUser = async () => {
+      try {
+        const res = await fetch('/api/auth/me');
+        if (res.ok) {
+          const data = await res.ok ? await res.json() : null;
+          setUser(data);
+        }
+      } catch (error) {
+        console.error('Failed to fetch user:', error);
+      }
+    };
+    fetchUser();
+  }, []);
 
   const handleLogout = async () => {
     setIsLoggingOut(true);
@@ -25,9 +41,9 @@ export default function PortalLayout({
   };
 
   return (
-    <div className="min-h-screen bg-surface-container-low flex flex-col md:flex-row">
-      {/* Sidebar */}
-      <aside className="w-full md:w-64 bg-primary text-on-primary shrink-0 flex flex-col">
+    <div className="h-screen bg-surface-container-low flex flex-col md:flex-row overflow-hidden">
+      {/* Sidebar - Fixed on desktop, top on mobile */}
+      <aside className="w-full md:w-64 bg-primary text-on-primary shrink-0 flex flex-col h-auto md:h-full overflow-y-auto">
         <div className="p-8 border-b border-on-primary/10">
           <h2 className="font-bodoni text-headline-md text-secondary-fixed">Alina Portal</h2>
           <p className="text-xs font-hanken uppercase tracking-widest opacity-50 mt-1">Resource Manager</p>
@@ -93,21 +109,21 @@ export default function PortalLayout({
       </aside>
 
       {/* Main Content */}
-      <main className="grow flex flex-col">
+      <main className="grow flex flex-col h-full overflow-hidden">
         <header className="h-16 bg-surface border-b border-on-surface/5 flex items-center justify-between px-8">
           <div className="flex items-center space-x-4 md:hidden">
              <Menu size={24} />
           </div>
           <div className="grow"></div>
-          <div className="flex items-center space-x-4">
+          <Link href="/portal/profile" className="flex items-center space-x-4 hover:bg-on-surface/5 p-2 rounded-xl transition-colors">
             <div className="text-right">
-              <p className="text-sm font-bold">Admin User</p>
-              <p className="text-[10px] uppercase tracking-wider opacity-50">Administrator</p>
+              <p className="text-sm font-bold">{user?.fullName || 'Loading...'}</p>
+              <p className="text-[10px] uppercase tracking-wider opacity-50">{user?.isAdmin ? 'Administrator' : 'Staff'}</p>
             </div>
             <div className="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-secondary font-bold">
-              A
+              {user?.fullName?.charAt(0) || '?'}
             </div>
-          </div>
+          </Link>
         </header>
         
         <div className="p-8 overflow-y-auto">

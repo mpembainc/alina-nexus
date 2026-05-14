@@ -19,6 +19,21 @@ async function main() {
     })
   }
 
+  console.log('Seeding default admin user...')
+  const bcrypt = require('bcryptjs')
+  const hashedPassword = await bcrypt.hash('admin123', 10)
+  
+  await prisma.user.upsert({
+    where: { email: 'admin@alina.com' },
+    update: {},
+    create: {
+      fullName: 'System Administrator',
+      email: 'admin@alina.com',
+      password: hashedPassword,
+      isAdmin: true,
+    },
+  })
+
   console.log('Seeding complete.')
 }
 
