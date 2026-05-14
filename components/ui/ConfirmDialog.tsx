@@ -57,14 +57,14 @@ export default function ConfirmDialog({
                 <button
                   disabled={isLoading}
                   onClick={onCancel}
-                  className="flex-1 px-6 py-4 rounded-xl font-hanken font-bold text-on-surface-variant hover:bg-surface-container transition-colors disabled:opacity-50"
+                  className="flex-1 px-6 py-4 rounded-xl font-hanken font-bold text-on-surface-variant/60 hover:text-on-surface-variant hover:bg-surface-container-high transition-colors disabled:opacity-50"
                 >
                   {cancelLabel}
                 </button>
                 <button
                   disabled={isLoading}
                   onClick={onConfirm}
-                  className="flex-1 px-6 py-4 rounded-xl font-hanken font-bold bg-error text-on-error hover:bg-error-fixed transition-all shadow-lg active:scale-95 disabled:opacity-50 flex items-center justify-center space-x-2"
+                  className="flex-[1.5] px-6 py-4 rounded-xl font-hanken font-bold bg-error text-on-error hover:bg-error-fixed transition-all shadow-lg shadow-error/20 active:scale-95 disabled:opacity-50 flex items-center justify-center space-x-2"
                 >
                   {isLoading && <Loader2 size={18} className="animate-spin" />}
                   <span>{confirmLabel}</span>

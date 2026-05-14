@@ -16,6 +16,12 @@
   --color-tertiary: #252522;
   --color-surface-container-low: #f6f3f2;
   --color-surface-container-lowest: #ffffff;
+  
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #410002;
+  --color-error-fixed: #ffb4ab;
 
   --font-bodoni: var(--font-bodoni);
   --font-hanken: var(--font-hanken);
