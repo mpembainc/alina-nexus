@@ -15,12 +15,12 @@ const Navbar = () => {
           </span>
         </Link>
         <div className="hidden md:flex items-center gap-8">
-          <a
+          <Link
             className="font-hanken text-label-md uppercase tracking-widest text-on-surface hover:text-secondary transition-colors duration-300"
-            href="#"
+            href="/weddings"
           >
             Weddings
-          </a>
+          </Link>
           <a
             className="font-hanken text-label-md uppercase tracking-widest text-on-surface hover:text-secondary transition-colors duration-300"
             href="#"
