@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { LayoutDashboard, Image as ImageIcon, Settings, LogOut, Menu } from 'lucide-react';
+import { LayoutDashboard, Image as ImageIcon, Settings, LogOut, Menu, Users } from 'lucide-react';
 
 export default function PortalLayout({
   children,
@@ -30,6 +30,14 @@ export default function PortalLayout({
           >
             <ImageIcon size={20} className="text-secondary-fixed group-hover:scale-110 transition-transform" />
             <span className="font-hanken font-medium">Gallery Images</span>
+          </Link>
+
+          <Link 
+            href="/portal/users" 
+            className="flex items-center space-x-3 px-4 py-3 rounded-lg hover:bg-on-primary/10 transition-colors group"
+          >
+            <Users size={20} className="text-secondary-fixed group-hover:scale-110 transition-transform" />
+            <span className="font-hanken font-medium">User Management</span>
           </Link>
 
           <div className="pt-4 pb-2 px-4">

@@ -51,7 +51,7 @@ export default function GalleryPage() {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       
-      <main className="flex-grow pt-32 pb-20 px-margin-desktop max-w-7xl mx-auto w-full">
+      <main className="grow pt-32 pb-20 px-margin-desktop max-w-7xl mx-auto w-full">
         <header className="mb-16 text-center">
           <span className="font-hanken text-label-md uppercase tracking-widest text-secondary block mb-4">
             The Visual Journal
@@ -70,7 +70,7 @@ export default function GalleryPage() {
               <motion.div
                 key={img.id}
                 layoutId={`img-${img.id}`}
-                className="relative aspect-[4/5] overflow-hidden cursor-pointer group"
+                className="relative aspect-4/5 overflow-hidden cursor-pointer group"
                 onClick={() => setSelectedIdx(idx)}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -101,7 +101,7 @@ export default function GalleryPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] bg-primary/95 backdrop-blur-xl flex items-center justify-center p-4 md:p-12"
+            className="fixed inset-0 z-100 bg-primary/95 backdrop-blur-xl flex items-center justify-center p-4 md:p-12"
             onClick={() => setSelectedIdx(null)}
           >
             <button
