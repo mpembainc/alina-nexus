@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "url": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=2069",
+    "title": "Grand Ballroom Gala"
+  },
+  {
+    "id": "2",
+    "url": "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2098",
+    "title": "Ethereal Garden Wedding"
+  },
+  {
+    "id": "3",
+    "url": "https://images.unsplash.com/photo-1510076857177-7470076d4098?q=80&w=2072",
+    "title": "Luxury Ceremony, Tanzania"
+  },
+  {
+    "id": "4",
+    "url": "/images/gallery/1.jpg",
+    "title": "Luxury Birthday Celebration"
+  },
+  {
+    "id": "5",
+    "url": "/images/gallery/2.webp",
+    "title": "Sophisticated Reception"
+  },
+  {
+    "id": "6",
+    "url": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070",
+    "title": "Serene Hotel Wedding, Tanzania"
+  },
+  {
+    "id": "7",
+    "url": "https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?q=80&w=2070",
+    "title": "Zanzibar Beachfront Soirée"
+  },
+  {
+    "id": "8",
+    "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=2070",
+    "title": "Tropical Island Wedding"
+  },
+  {
+    "id": "9",
+    "url": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=2098",
+    "title": "Zanzibar Sunset Celebration"
+  }
+]
