@@ -39,12 +39,12 @@ const Navbar = () => {
           >
             Gallery
           </Link>
-          <a
+          <Link
             className="font-hanken text-label-md uppercase tracking-widest text-on-surface hover:text-secondary transition-colors duration-300"
-            href="#"
+            href="/team"
           >
-            Journal
-          </a>
+            The Team
+          </Link>
         </div>
         <a
           href="mailto:tehamasob@gmail.com"

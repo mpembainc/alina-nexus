@@ -71,6 +71,16 @@ export default function PortalLayout({
           </Link>
 
           <Link 
+            href="/portal/team" 
+            className="flex items-center space-x-3 px-4 py-3 rounded-xl hover:bg-on-primary/10 transition-all duration-300 group"
+          >
+            <div className="w-8 h-8 rounded-lg bg-on-primary/5 flex items-center justify-center group-hover:bg-secondary-fixed group-hover:text-primary transition-colors">
+              <Users size={18} className="transition-transform group-hover:scale-110" />
+            </div>
+            <span className="font-hanken font-semibold text-sm tracking-wide">Team Management</span>
+          </Link>
+
+          <Link 
             href="/portal/users" 
             className="flex items-center space-x-3 px-4 py-3 rounded-xl hover:bg-on-primary/10 transition-all duration-300 group"
           >

@@ -1,0 +1,148 @@
+-- MySQL dump 10.13  Distrib 8.0.18, for Win64 (x86_64)
+--
+-- Host: 127.0.0.1    Database: alina_event_db
+-- ------------------------------------------------------
+-- Server version	8.0.43
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `_prisma_migrations`
+--
+
+DROP TABLE IF EXISTS `_prisma_migrations`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `_prisma_migrations` (
+  `id` varchar(36) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `checksum` varchar(64) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `finished_at` datetime(3) DEFAULT NULL,
+  `migration_name` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `logs` text COLLATE utf8mb4_unicode_ci,
+  `rolled_back_at` datetime(3) DEFAULT NULL,
+  `started_at` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  `applied_steps_count` int unsigned NOT NULL DEFAULT '0',
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `_prisma_migrations`
+--
+
+LOCK TABLES `_prisma_migrations` WRITE;
+/*!40000 ALTER TABLE `_prisma_migrations` DISABLE KEYS */;
+INSERT INTO `_prisma_migrations` VALUES ('850373ac-d0ca-4c8c-9161-8a9ec849f73a','3a997272b3dd40628e82ca3385a5f5dd98869570681393bd9c4976af5e3acf91','2026-05-14 10:51:33.995','20260514105133_init_mysql',NULL,NULL,'2026-05-14 10:51:33.901',1);
+/*!40000 ALTER TABLE `_prisma_migrations` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `galleryimage`
+--
+
+DROP TABLE IF EXISTS `galleryimage`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `galleryimage` (
+  `id` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `url` varchar(500) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `title` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `createdAt` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  `updatedAt` datetime(3) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `galleryimage`
+--
+
+LOCK TABLES `galleryimage` WRITE;
+/*!40000 ALTER TABLE `galleryimage` DISABLE KEYS */;
+INSERT INTO `galleryimage` VALUES ('cmp5dx8zj0000pn7o381h9q4j','https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=2069','Grand Ballroom Gala','2026-05-14 11:08:05.696','2026-05-14 11:08:05.696'),('cmp5dx8zz0001pn7oi8mw7yx2','https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2098','Ethereal Garden Wedding','2026-05-14 11:08:05.711','2026-05-14 11:08:05.711'),('cmp5dx9090002pn7ol9t8tovh','https://images.unsplash.com/photo-1510076857177-7470076d4098?q=80&w=2072','Luxury Ceremony, Tanzania','2026-05-14 11:08:05.721','2026-05-14 11:08:05.721'),('cmp5dx90h0003pn7oyplbjnda','/images/gallery/1.jpg','Luxury Birthday Celebration','2026-05-14 11:08:05.730','2026-05-14 11:08:05.730'),('cmp5dx90p0004pn7oz4ixsrb4','/images/gallery/2.webp','Sophisticated Reception','2026-05-14 11:08:05.738','2026-05-14 11:08:05.738'),('cmp5dx90x0005pn7oicpwjwdn','https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070','Serene Hotel Wedding, Tanzania','2026-05-14 11:08:05.745','2026-05-14 11:08:05.745'),('cmp5dx9150006pn7ofkotkiw0','https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?q=80&w=2070','Zanzibar Beachfront Soirée','2026-05-14 11:08:05.754','2026-05-14 11:08:05.754'),('cmp5dx91d0007pn7odlndou90','https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=2070','Tropical Island Wedding','2026-05-14 11:08:05.761','2026-05-14 11:08:05.761'),('cmp5dx91k0008pn7ojbsy5ctz','https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=2098','Zanzibar Sunset Celebration','2026-05-14 11:08:05.769','2026-05-14 11:08:05.769'),('cmp5dxs2w0000pn4ce6dfwmuw','https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=2069','Grand Ballroom Gala','2026-05-14 11:08:30.440','2026-05-14 11:08:30.440'),('cmp5dxs3j0001pn4csh0yuctg','https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2098','Ethereal Garden Wedding','2026-05-14 11:08:30.463','2026-05-14 11:08:30.463'),('cmp5dxs3r0002pn4cpblfdve3','https://images.unsplash.com/photo-1510076857177-7470076d4098?q=80&w=2072','Luxury Ceremony, Tanzania','2026-05-14 11:08:30.472','2026-05-14 11:08:30.472'),('cmp5dxs410003pn4cca89uo86','/images/gallery/1.jpg','Luxury Birthday Celebration','2026-05-14 11:08:30.481','2026-05-14 11:08:30.481'),('cmp5dxs4a0004pn4co4zpr0sy','/images/gallery/2.webp','Sophisticated Reception','2026-05-14 11:08:30.490','2026-05-14 11:08:30.490'),('cmp5dxs4h0005pn4cf8ihyxqi','https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070','Serene Hotel Wedding, Tanzania','2026-05-14 11:08:30.498','2026-05-14 11:08:30.498'),('cmp5dxs4o0006pn4cm46uihut','https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?q=80&w=2070','Zanzibar Beachfront Soirée','2026-05-14 11:08:30.505','2026-05-14 11:08:30.505'),('cmp5dxs4v0007pn4cfeb33wge','https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=2070','Tropical Island Wedding','2026-05-14 11:08:30.512','2026-05-14 11:08:30.512'),('cmp5dxs540008pn4cx40w2su7','https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=2098','Zanzibar Sunset Celebration','2026-05-14 11:08:30.520','2026-05-14 11:08:30.520');
+/*!40000 ALTER TABLE `galleryimage` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `teammember`
+--
+
+DROP TABLE IF EXISTS `teammember`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `teammember` (
+  `id` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `name` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `role` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `bio` text COLLATE utf8mb4_unicode_ci NOT NULL,
+  `imageUrl` varchar(500) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `order` int NOT NULL DEFAULT '0',
+  `createdAt` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  `updatedAt` datetime(3) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `teammember`
+--
+
+LOCK TABLES `teammember` WRITE;
+/*!40000 ALTER TABLE `teammember` DISABLE KEYS */;
+INSERT INTO `teammember` VALUES ('cmp5jkkf00000pnkcgg72nav3','Anisa Mzee','Founder','A streamlined navigation bar and footer that keep the focus on high-end imagery and effortless inquiry','https://images.pexels.com/photos/15154961/pexels-photo-15154961.jpeg?cs=srgb&dl=pexels-7lat-15154961.jpg&fm=jpg',1,'2026-05-14 13:46:11.676','2026-05-14 13:46:11.676'),('cmp5jo4q90002pnkcftppvm7e','Nassra Edward','Director','A streamlined navigation bar and footer that keep the focus on high-end imagery and effortless inquiry','https://images.pexels.com/photos/16314165/pexels-photo-16314165/free-photo-of-beautiful-woman-in-a-hijab.jpeg',2,'2026-05-14 13:48:57.968','2026-05-14 13:48:57.968'),('cmp5jtmsb0003pnkcq8h08j2e','Aisha Mondarika','Marketing Manager','A streamlined navigation bar and footer that keep the focus on high-end imagery and effortless inquiry','https://thumbs.dreamstime.com/b/carefree-wet-sexy-bikini-model-enjoying-outdoor-tropical-shower-beautiful-woman-long-hair-showering-outside-palms-147526753.jpg',3,'2026-05-14 13:53:14.651','2026-05-14 13:53:14.651');
+/*!40000 ALTER TABLE `teammember` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `user`
+--
+
+DROP TABLE IF EXISTS `user`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `user` (
+  `id` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `fullName` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `email` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `password` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `isAdmin` tinyint(1) NOT NULL DEFAULT '0',
+  `createdAt` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  `updatedAt` datetime(3) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `User_email_key` (`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `user`
+--
+
+LOCK TABLES `user` WRITE;
+/*!40000 ALTER TABLE `user` DISABLE KEYS */;
+INSERT INTO `user` VALUES ('cmp5dez0a0000pncg4dsx2da3','Hussein Muhammad','huss@gmail.com','$2b$10$CIPDtluqlM8CPtD1MRFT4eTaV/A/DeYJxt0kEhgzQ5L7uC0tidMXm',1,'2026-05-14 10:53:52.954','2026-05-14 12:41:00.972'),('cmp5dfmjh0001pncglezxr2j5','Alina Anisa','anisa@gmail.com','$2b$10$/aqTW6AnGiyZR8zALE3L0uR8IuvnUoit4f7IpmSlxuZzJH6XrPHyC',0,'2026-05-14 10:54:23.453','2026-05-14 10:54:23.453'),('cmp5dxsaa0009pn4cq28zn0x4','System Administrator','admin@alina.com','$2b$10$nR43Dhh09uAz2cd8pDtJSOtVNbEmzEsv5CxYXSddkPC.pw98xLAlO',1,'2026-05-14 11:08:30.702','2026-05-14 11:08:30.702');
+/*!40000 ALTER TABLE `user` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Dumping routines for database 'alina_event_db'
+--
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2026-05-14 18:41:44

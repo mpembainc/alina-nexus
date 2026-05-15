@@ -16,6 +16,8 @@ model GalleryImage {
   title     String   @db.VarChar(255)
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+
+  @@map("galleryimage")
 }
 
 model User {
@@ -26,4 +28,19 @@ model User {
   isAdmin   Boolean  @default(false)
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+
+  @@map("user")
+}
+
+model TeamMember {
+  id        String   @id @default(cuid())
+  name      String   @db.VarChar(255)
+  role      String   @db.VarChar(255)
+  bio       String   @db.Text
+  imageUrl  String?  @db.VarChar(500)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("teammember")
 }
