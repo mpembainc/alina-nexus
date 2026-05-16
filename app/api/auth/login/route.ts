@@ -55,7 +55,7 @@ export async function POST(request: Request) {
     // Set cookie
     (await cookies()).set('auth_token', token, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
+      secure: false, // Changed from process.env.NODE_ENV === 'production' for VPS compatibility
       sameSite: 'lax',
       maxAge: 60 * 60 * 24, // 24 hours
       path: '/',

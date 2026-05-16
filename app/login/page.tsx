@@ -29,8 +29,7 @@ export default function LoginPage() {
       if (res.ok) {
         setToast({ isVisible: true, message: 'Authentication successful', type: 'success' });
         setTimeout(() => {
-          router.push('/portal');
-          router.refresh();
+          window.location.href = '/portal';
         }, 1000);
       } else {
         setToast({ isVisible: true, message: data.error || 'Invalid credentials', type: 'error' });
