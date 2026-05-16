@@ -2,6 +2,7 @@ services:
   app:
     build: .
     container_name: alina_event
+    restart: unless-stopped
     ports:
       - "3010:3000"
     depends_on:
